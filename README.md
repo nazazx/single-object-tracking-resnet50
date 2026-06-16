@@ -32,7 +32,7 @@ Red boxes are tracker predictions. A validation reference video with ground trut
 
 ```text
 .
-├── student_draft.ipynb              # Main notebook: data loading, training, tracking, analysis
+├── student_draft_new.ipynb          # Main notebook: data loading, training, tracking, analysis
 ├── hyperparam_search_tracking.py    # Tracking hyperparameter search on validation sequences
 ├── scripts/
 │   ├── create_demo_video.py         # Builds MP4 demos from prediction CSVs
@@ -76,7 +76,7 @@ The notebook includes the original cloud-storage reference for the assignment ar
 Open the full experiment notebook:
 
 ```bash
-jupyter notebook student_draft.ipynb
+jupyter notebook student_draft_new.ipynb
 ```
 
 Run a small hyperparameter search:
@@ -111,7 +111,7 @@ python scripts/export_predictions.py --split test
 
 ## Current Results
 
-The saved validation predictions achieve an average sequence-level mean IoU of `0.3582` and success rate at IoU 0.5 of `0.4046`. Performance is strong on easier sequences such as Fish, Man, Bolt, and MountainBike, while heavy occlusion, low contrast, distractors, and accumulated drift remain the main failure cases.
+The saved validation predictions achieve an average sequence-level mean IoU of `0.4068` and success rate at IoU 0.5 of `0.4609`. Performance is strong on easier sequences such as Fish, Man, Bolt, Human4, and MountainBike, while heavy occlusion, low contrast, distractors, and accumulated drift remain the main failure cases.
 
 ## CV Summary
 

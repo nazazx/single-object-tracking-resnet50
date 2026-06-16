@@ -18,6 +18,10 @@ env/
 # Jupyter local state
 .ipynb_checkpoints/
 
+# Keep only the final notebook in Git.
+*.ipynb
+!student_draft_new.ipynb
+
 # Large local dataset and model artifacts
 data/sequences/*
 !data/sequences/.gitkeep
@@ -25,11 +29,6 @@ checkpoint/*.pt
 checkpoint/*.pth
 checkpoint/*.ckpt
 !checkpoint/.gitkeep
-
-# Duplicate / scratch notebooks kept locally
-copy.ipynb
-student_draft copy.ipynb
-student_draft_d.ipynb
 
 # Generated archives and duplicate output folders
 outputs/*.zip
