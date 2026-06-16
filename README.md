@@ -4,9 +4,9 @@ PyTorch implementation of a crop-based single-object tracker for a computer visi
 
 ## Demo
 
-Click the preview to watch a short tracking demo:
+Click the preview to watch a validation demo with ground truth and prediction boxes:
 
-[![TestSeq1 tracking demo preview](media/testseq1_tracking_demo_poster.jpg)](media/testseq1_tracking_demo.mp4)
+[![Fish validation tracking demo preview](media/fish_validation_demo_poster.jpg)](media/fish_validation_demo.mp4)
 
 Test-sequence demos:
 
