@@ -1,0 +1,41 @@
+# macOS / editor noise
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter local state
+.ipynb_checkpoints/
+
+# Large local dataset and model artifacts
+data/sequences/*
+!data/sequences/.gitkeep
+checkpoint/*.pt
+checkpoint/*.pth
+checkpoint/*.ckpt
+!checkpoint/.gitkeep
+
+# Duplicate / scratch notebooks kept locally
+copy.ipynb
+student_draft copy.ipynb
+student_draft_d.ipynb
+
+# Generated archives and duplicate output folders
+outputs/*.zip
+outputs/validation 2/
+outputs/videos/
+outputs/test_videos/
+
+# Local logs
+*.log
